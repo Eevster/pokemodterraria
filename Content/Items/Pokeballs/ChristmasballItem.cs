@@ -1,0 +1,47 @@
+using Pokemod.Content.Items.Apricorns;
+using Pokemod.Content.NPCs;
+using Terraria.ID;
+using Terraria.ModLoader;
+
+namespace Pokemod.Content.Items.Pokeballs
+{
+	public class ChristmasballItem : BallItem
+	{
+		protected override int BallProj => ModContent.ProjectileType<ChristmasballProj>();
+		protected override int BallValue => 1000;
+		protected override float CatchRate => 1f;
+
+        public override void SetStaticDefaults()
+        {
+            base.SetStaticDefaults();
+			ItemID.Sets.ShimmerTransformToItem[Type] = ModContent.ItemType<UltraballItem>();
+        }
+
+        public override void AddRecipes() {
+			CreateRecipe(8)
+				.AddIngredient(ModContent.ItemType<RedApricorn>(), 1)
+				.AddRecipeGroup(RecipeGroupID.IronBar, 1)
+				.AddTile(TileID.WorkBenches)
+				.Register();
+		}
+    }
+
+	public class ChristmasballProj : BallProj {
+        public override bool FailureProb(float catchRate)
+        {
+            if (targetPokemon != null)
+            {
+                if (targetPokemon.GetGlobalNPC<PokemonNPCData>().variant == "Christmas") catchRate = 5f;
+            }
+
+            return RegularProb(catchRate);
+        }
+        public override void SetExtraPokemonEffects(ref CaughtPokemonItem pokeItem)
+        {
+            if (pokeItem.PokemonName == "Gastly")
+            {
+                pokeItem.variant = "Christmas";
+            }
+        }
+    }
+}

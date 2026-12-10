@@ -650,6 +650,7 @@ Projectiles: {
 	// PaldeanWooperPetProjectile.DisplayName: Paldean Wooper Pet Projectile
 	// ClodsirePetProjectileShiny.DisplayName: Clodsire Pet Projectile Shiny
 	// ClodsirePetProjectile.DisplayName: Clodsire Pet Projectile
+	// ChristmasballProj.DisplayName: Christmasball
 }
 
 Items: {
@@ -2840,6 +2841,11 @@ Items: {
 			A peculiar stone that can make certain species of pokemon evolve. It has a dark spooky aura.
 			''' */
 		// DisplayName: Dusk Stone
+	}
+
+	ChristmasballItem: {
+		// Tooltip: ""
+		// DisplayName: Christmas Ball
 	}
 }
 
