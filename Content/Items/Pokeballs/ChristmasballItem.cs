@@ -38,7 +38,7 @@ namespace Pokemod.Content.Items.Pokeballs
         }
         public override void SetExtraPokemonEffects(ref CaughtPokemonItem pokeItem)
         {
-            if (pokeItem.PokemonName == "Gastly")
+            if (pokeItem.PokemonName == "Gastly" || pokeItem.PokemonName == "Haunter" || pokeItem.PokemonName == "Gengar" || pokeItem.PokemonName == "Charmander" || pokeItem.PokemonName == "Charmeleon" || pokeItem.PokemonName == "Charizard" || pokeItem.PokemonName == "Tinkatink" || pokeItem.PokemonName == "Tinkatuff" || pokeItem.PokemonName == "Tinkaton" || pokeItem.PokemonName == "Magnamite" || pokeItem.PokemonName == "Magneton" || pokeItem.PokemonName == "Caterpie" || pokeItem.PokemonName == "Metapod" || pokeItem.PokemonName == "Butterfree")
             {
                 pokeItem.variant = "Christmas";
             }
