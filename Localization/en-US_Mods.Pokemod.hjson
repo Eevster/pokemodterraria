@@ -1378,8 +1378,8 @@ Items: {
 	}
 
 	BlueHealer: {
-		DisplayName: Blue Healer
-		Tooltip: ""
+		DisplayName: Poke Healer
+		Tooltip: Useful machine to heal your pokemon, right click to use it, it can only be used every 3 minutes
 	}
 
 	BikeVoucher: {
@@ -1412,18 +1412,18 @@ Items: {
 	}
 
 	GreenHealer: {
-		DisplayName: Green Healer
-		Tooltip: ""
+		DisplayName: Poke Healer
+		Tooltip: Useful machine to heal your pokemon, right click to use it, it can only be used every 3 minutes
 	}
 
 	OrangeHealer: {
-		DisplayName: Orange Healer
-		Tooltip: ""
+		DisplayName: Poke Healer
+		Tooltip: Useful machine to heal your pokemon, right click to use it, it can only be used every 3 minutes
 	}
 
 	PinkHealer: {
-		DisplayName: Pink Healer
-		Tooltip: ""
+		DisplayName: Poke Healer
+		Tooltip: Useful machine to heal your pokemon, right click to use it, it can only be used every 3 minutes
 	}
 
 	BlastoiseMegaStoneItem: {

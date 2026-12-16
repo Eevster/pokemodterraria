@@ -15,7 +15,7 @@ namespace Pokemod.Common.GlobalItems
         public override void ModifyItemLoot(Item item, ItemLoot itemLoot)
         {
             if (item.type == ItemID.Present)
-                itemLoot.Add(ItemDropRule.Common(ModContent.ItemType<Content.Items.Pokeballs.ChristmasballItem>(), 50));
+                itemLoot.Add(ItemDropRule.Common(ModContent.ItemType<Content.Items.Pokeballs.ChristmasballItem>(), 50, 3, 10));
         }
     }
 }
