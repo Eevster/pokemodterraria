@@ -20,7 +20,7 @@ namespace Pokemod.Content.Items.Tools
 			Item.fishingPole = 18; // Sets the poles fishing power
 			Item.shootSpeed = 14f; // Sets the speed in which the bobbers are launched. Wooden Fishing Pole is 9f and Golden Fishing Rod is 17f.
 			Item.shoot = ModContent.ProjectileType<PokeBobber>(); // The bobber projectile. Note that this will be overridden by Fishing Bobber accessories if present, so don't assume the bobber spawned is the specified projectile. https://terraria.wiki.gg/wiki/Fishing_Bobbers
-			Item.value = Item.buyPrice(gold: 60);
+			Item.value = Item.buyPrice(platinum: 1, gold: 20);
 		}
 
 		// Grants the High Test Fishing Line bool if holding the item.

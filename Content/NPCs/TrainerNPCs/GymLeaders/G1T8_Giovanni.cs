@@ -32,7 +32,7 @@ namespace Pokemod.Content.NPCs.TrainerNPCs.GymLeaders
 		public override void GiveRewards(Player opponent)
         {
 			opponent.QuickSpawnItem(NPC.GetSource_FromThis(), ModContent.ItemType<EarthBadge>(), 1);
-			opponent.QuickSpawnItem(NPC.GetSource_FromThis(), ItemID.GoldCoin, 15);
+			opponent.QuickSpawnItem(NPC.GetSource_FromThis(), ItemID.GoldCoin, 21);
 
 			switch (Main.rand.Next(2))
 			{
