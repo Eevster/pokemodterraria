@@ -1,4 +1,4 @@
-displayName = Pokemod V1.5 (Spooky Season)
+displayName = Pokemod V1.6 (Winter Wonderland)
 author = Eevster
-version = 1.5
+version = 1.6
 modReferences = SubworldLibrary, StructureHelper
