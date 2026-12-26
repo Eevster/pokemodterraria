@@ -209,11 +209,12 @@ namespace Pokemod.Content.NPCs.MerchantNPCs
 		public override void SetChatButtons(ref string button, ref string button2)
 		{ // What the chat buttons are when you open up the chat UI
 			button = Language.GetTextValue("Mods.Pokemod.Dialogue.MoveTutor.Button");
-		}
+            button2 = Language.GetTextValue("Mods.Pokemod.Dialogue.MoveTutor.Button2");
+        }
 
 		public override void OnChatButtonClicked(bool firstButton, ref string shop)
 		{
-            MoveTutorUISystem uiSystem = ModContent.GetInstance<MoveTutorUISystem>();
+			MoveTutorUISystem uiSystem = ModContent.GetInstance<MoveTutorUISystem>();
 			uiSystem.ShowMyUI(NPC);
             Main.npcChatText = "";
         }

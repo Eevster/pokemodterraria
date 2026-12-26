@@ -651,6 +651,8 @@ Projectiles: {
 	ClodsirePetProjectileShiny.DisplayName: Clodsire Pet Projectile Shiny
 	ClodsirePetProjectile.DisplayName: Clodsire Pet Projectile
 	ChristmasballProj.DisplayName: Christmasball
+	CastformPetProjectileShiny.DisplayName: Castform Pet Projectile Shiny
+	CastformPetProjectile.DisplayName: Castform Pet Projectile
 }
 
 Items: {
@@ -5807,6 +5809,11 @@ NPCs: {
 		Description: After losing a territorial struggle, Wooper began living on land. The Pokémon changed over time, developing a poisonous film to protect its body.
 	}
 
+	CastformCritterNPC: {
+		DisplayName: Castform
+		Description: Its appearance changes with the weather. Recently, its molecules were found to be just like water.
+	}
+
 	BulbasaurCritterNPCShiny.DisplayName: Bulbasaur  Shiny
 	CharmanderCritterNPCShiny.DisplayName: Charmander  Shiny
 	SquirtleCritterNPCShiny.DisplayName: Squirtle  Shiny
@@ -6052,6 +6059,7 @@ NPCs: {
 	OrthwormCritterNPC_Body.DisplayName: Orthworm
 	OrthwormCritterNPCShiny_Tail.DisplayName: Orthworm Shiny
 	OrthwormCritterNPCShiny_Body.DisplayName: Orthworm Shiny
+	CastformCritterNPCShiny.DisplayName: Castform Shiny
 
 	PokemonProfessor: {
 		DisplayName: Pokemon Professor
