@@ -235,6 +235,20 @@ namespace Pokemod.Content.NPCs
 			return newGender;
 		}
 
+        public static string[] GetPosibleVariants(string pokemonName)
+		{
+			if (ModContent.TryFind<ModNPC>("Pokemod", pokemonName + "CritterNPC", out var npcBase))
+			{
+				PokemonWildNPC npc = (PokemonWildNPC)npcBase;
+				if(npc is not null)
+				{
+					return npc.variants;
+				}
+			}
+
+			return null;
+		}
+
         public static string GetTypeColor(int type)
         {
             string[] typeColors = ["ffffff", "ff7800", "79c3e8", "a004ff", "732400",

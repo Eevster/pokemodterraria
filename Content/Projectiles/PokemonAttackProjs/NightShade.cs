@@ -64,7 +64,7 @@ namespace Pokemod.Content.Projectiles.PokemonAttackProjs
             base.ModifyHitNPC(target, ref modifiers);
 			PokemonPetProjectile pokemonOwner = (PokemonPetProjectile)pokemonProj.ModProjectile;
             //modifiers.FinalDamage *= 1;
-            modifiers.FinalDamage += (int)(pokemonOwner.pokemonLvl * 10f) - 1;
+            modifiers.FinalDamage.Base = (int)(pokemonOwner.pokemonLvl * 10f) - 1 + Trainer.trainerGloveExtraDamage;
         }
 
         public override void ModifyHitPlayer(Player target, ref Player.HurtModifiers modifiers)
@@ -72,7 +72,7 @@ namespace Pokemod.Content.Projectiles.PokemonAttackProjs
             base.ModifyHitPlayer(target, ref modifiers);
             PokemonPetProjectile pokemonOwner = (PokemonPetProjectile)pokemonProj.ModProjectile;
             //modifiers.FinalDamage *= 1;
-            modifiers.FinalDamage += (int)(pokemonOwner.pokemonLvl * 4f) - 1;
+            modifiers.FinalDamage.Base = (int)(pokemonOwner.pokemonLvl * 4f) - 1 + Trainer.trainerGloveExtraDamage;
         }
 
         public override void ModifyHitPokemonPet(PokemonPetProjectile target, ref int damage)
@@ -80,7 +80,7 @@ namespace Pokemod.Content.Projectiles.PokemonAttackProjs
             base.ModifyHitPokemonPet(target, ref damage);
 			PokemonPetProjectile pokemonOwner = (PokemonPetProjectile)pokemonProj.ModProjectile;
             //modifiers.FinalDamage *= 1;
-            damage += (int)(pokemonOwner.pokemonLvl * 4f) - 1;
+            damage = (int)(pokemonOwner.pokemonLvl * 4f) - 1 + Trainer.trainerGloveExtraDamage;
         }
 
 
