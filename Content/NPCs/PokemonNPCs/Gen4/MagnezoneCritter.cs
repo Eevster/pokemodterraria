@@ -25,8 +25,10 @@ namespace Pokemod.Content.NPCs.PokemonNPCs
 		public override float catchRate => 30;
 
 		public override float maleChance => -1f;
-		
-		public override int[][] spawnConditions =>
+
+        public override string[] variants => ["Christmas"];
+
+        public override int[][] spawnConditions =>
 		[
 			[(int)SpawnArea.Sky, (int)DayTimeStatus.All, (int)WeatherStatus.All]
         ];
