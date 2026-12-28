@@ -304,7 +304,7 @@ namespace Pokemod.Content.NPCs.MerchantNPCs
 
 							if (itemCount >= sampleType.sampleQuantity)
 							{
-								if (sampleType.minLevel < WorldLevel.MaxWorldLevel)
+								if (sampleType.minLevel < WorldLevel.MaxWorldLevel || sampleType.minLevel == WorldLevel.MaxWorldLevel)
 								{
 									if (ball == null)
 									{
