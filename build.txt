@@ -1,4 +1,4 @@
-displayName = Pokemod V1.6 (Winter Wonderland)
+displayName = Pokemod V1.6.1 (Winter Wonderland)
 author = Eevster
-version = 1.6
+version = 1.6.1
 modReferences = SubworldLibrary, StructureHelper

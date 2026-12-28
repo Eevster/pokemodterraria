@@ -41,6 +41,17 @@ Detailed Change Log:
 --Fixed Venonat's Spawn Conditions
 
 
+Pokemod 1.6.1
+
+Detailed Change Log:
+
+-Bug Fixes
+--Price of Super Rod fixed
+--Night Shade damage fixed
+--Fixed World Level logic with fossils
+--Fixed issue with mounting Christmas Magnezone
+
+
 
 Legal:
 This mod is inspired by the Pokémon franchise and aims to bring Pokémon-like mechanics to Terraria. 
