@@ -31,13 +31,13 @@ namespace Pokemod.Content.NPCs.PokemonNPCs
 			bestiaryEntry.AddTags(BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.Surface);
 			base.SetBestiary(database, bestiaryEntry);
 		}
-		public override float SpawnChance(NPCSpawnInfo spawnInfo) {
+		/*public override float SpawnChance(NPCSpawnInfo spawnInfo) {
 			if (spawnInfo.Player.ZoneForest) {
                 return GetSpawnChance(spawnInfo, SpawnCondition.OverworldDay.Chance * 0.05f);
             }
 
 			return 0f;
-		}
+		}*/
 	}
 
 	public class CastformCritterNPCShiny : CastformCritterNPC { }
