@@ -29,8 +29,8 @@ namespace Pokemod.Content.NPCs.PokemonNPCs
 			bestiaryEntry.AddTags(BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.Surface);
 		}
 		public override float SpawnChance(NPCSpawnInfo spawnInfo) {
-				if (spawnInfo.Player.ZoneSnow) {
-                return GetSpawnChance(spawnInfo, SpawnCondition.OverworldDay.Chance * 0.09f);
+				if (spawnInfo.Player.ZoneJungle) {
+                return GetSpawnChance(spawnInfo, SpawnCondition.OverworldDay.Chance * 0.01f);
 			}
 
 			return 0f;

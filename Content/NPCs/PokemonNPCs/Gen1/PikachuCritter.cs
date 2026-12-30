@@ -18,8 +18,10 @@ namespace Pokemod.Content.NPCs.PokemonNPCs
 		public override int[] fallStartEnd => [13,15];
 		public override int[] attackStartEnd => [18,25];
 		public override float catchRate => 190;
-		
-		public override int[][] spawnConditions =>
+
+        public override string[] variants => ["Anniversary"];
+
+        public override int[][] spawnConditions =>
 		[
 			[(int)SpawnArea.Surface, (int)DayTimeStatus.Day, (int)WeatherStatus.All]
         ];
